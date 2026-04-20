@@ -212,7 +212,7 @@ export default function Footer() {
         {/* Bottom Bar */}
         <div className="border-t border-gold/20 mt-8 pt-6 text-center space-y-1">
           <p className="text-gold-light/60 text-sm">
-            © {new Date().getFullYear()} Kashmir Royal Traders. All Rights Reserved. | Crafted with ❤️ in Kashmir
+            © {new Date().getFullYear()} Kashmir Royal Traders. All Rights Reserved.
           </p>
           <p className="text-gold-light/50 text-xs">
             Designed and Developed by{' '}
